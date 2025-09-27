@@ -4,7 +4,7 @@ Sistema de Key Snow Hub GUI - Português
 Interface aprimorada e mais bonita, com nome alterado para Snow Hub.
 Todos os textos em português. O botão "Obter Key" copia o link desejado.
 
-loadstring(game:HttpGet('https://raw.githubusercontent.com/snowftw/script-priv/main/snowhub_key_gui_ptbr.lua'))()
+loadstring(game:HttpGet('https://raw.githubusercontent.com/snowftw/sherrek-priv/main/snowhub_key_gui_ptbr.lua'))()
 ]]
 
 local player = game:GetService('Players').LocalPlayer
